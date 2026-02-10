@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.venv
+data/supply_chain.db  # Optional: Keep this if you want users to have seed data, remove if you want a fresh DB.
